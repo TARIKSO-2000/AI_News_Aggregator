@@ -5,8 +5,8 @@ from sqlalchemy.orm import Session
 
 from app.models.article import Article
 from app.models.source import Source
-from app.services.text_cleaner import clean_text
 
+from app.services.web_scraper import extract_article_content
 def get_published_date(entry):
     if entry.get("published_parsed"):
         return datetime(*entry.published_parsed[:6])
@@ -60,7 +60,7 @@ def collect_rss_articles(db: Session):
                 source_id=source.id,
                 title=title,
                 url=article_url,
-                content=clean_text(entry.get("summary")),
+                content=extract_article_content(article_url),
                 published_at=published_at,
             )
 
