@@ -25,6 +25,36 @@ RSS_SOURCES = [
         "url": "https://blogs.nvidia.com/feed/",
         "source_type": "rss",
     },
+    {
+        "name": "DeepMind Blog",
+        "url": "https://deepmind.google/blog/rss.xml",
+        "source_type": "rss",
+    },
+    {
+        "name": "Anthropic News",
+        "url": "https://www.anthropic.com/news/rss",
+        "source_type": "rss",
+    },
+    {
+        "name": "TechCrunch AI",
+        "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+        "source_type": "rss",
+    },
+    {
+        "name": "VentureBeat AI",
+        "url": "https://venturebeat.com/category/ai/feed/",
+        "source_type": "rss",
+    },
+    {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/rss/index.xml",
+        "source_type": "rss",
+    },
+    {
+        "name": "MIT News AI",
+        "url": "https://news.mit.edu/topic/artificial-intelligence2/feed",
+        "source_type": "rss",
+    },
 ]
 
 

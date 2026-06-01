@@ -10,6 +10,8 @@ class ArticleRead(BaseModel):
     url: str
     content: str | None
     published_at: datetime | None
+    score: int
+    score_reason: str | None
     created_at: datetime
 
     model_config = {"from_attributes": True}

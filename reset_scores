@@ -1,0 +1,8 @@
+from app.database import SessionLocal
+from app.models.article import Article
+db = SessionLocal()
+db.query(Article).update({"score": 0, "score_reason": None})
+db.commit()
+db.close()
+print("Reset done")
+

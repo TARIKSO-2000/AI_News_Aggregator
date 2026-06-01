@@ -19,3 +19,8 @@ def get_db():
         yield db
     finally:
         db.close()
+
+
+# Import models to register them with Base metadata
+# This ensures all foreign key relationships are recognized
+from app.models import article, source  # noqa: F401, E402
